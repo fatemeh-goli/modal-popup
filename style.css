@@ -1,0 +1,73 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("/image/background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+#intro-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#title {
+    color: #FAEB95;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+#open-modal-button {
+    width: 230px;
+    height: 35px;
+    font-size: 20px;
+    padding: 5px;
+    color: #123458;
+    background-color: #EBEBD8;
+    border: 2px solid #EBEBD8;
+    outline: 2px solid #e5e5c5;
+    border-radius: 3px;
+}
+
+#modal {
+    display: none;
+    width: 700px;
+    background-color: #EBEBD8;
+    line-height: 25px;
+    padding: 10px;
+    border-radius: 5px;
+    position: fixed;
+    bottom: 290px;
+    left: 430px;
+}
+
+#modal-text {
+    font-size: 20px;
+    color: #123458;
+}
+#close-modal-button {
+    position: absolute;
+    left: 665px;
+    bottom:160px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    border: 3px solid #EBEBD8;
+    background-color: #bdd4ed;
+}
+#modal.show-modal {
+    display: block;
+}
